@@ -1,0 +1,27 @@
+{
+  "name": "Indian Intelligence Stack — IKS Life Skills Curriculum",
+  "short_name": "IIS Curriculum",
+  "description": "Interactive 12-week life skills curriculum built on Indian Knowledge Systems. Story → Reflection → Strategy → Simulation → Application.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0C2340",
+  "theme_color": "#0C2340",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "books"],
+  "lang": "en",
+  "dir": "ltr"
+}
